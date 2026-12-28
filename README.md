@@ -8,6 +8,16 @@ The game reads the camp, the rooms, the people, the texts and the tune from the 
 
 You are a prisoner of war in a castle by the sea. Follow the day of the camp, find things that help, and get out with a compass and either papers or a purse. The rules, the people and their ways through the day are those of the original, at its speed.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [The Great Escape Enhancer](https://spun.nextbestnetwork.com/catalogue/fajfhw). On a Next with SPUN:
+
+```
+.spun get fajfhw
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/fajfhw/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_great_escape](https://www.stalepixels.com/dev/spooge/the_great_escape/).
+
 ## Play
 
 Open `TheGreatEscape.nex` in the NextZXOS Browser. The game needs a Next with 2 MB.
